@@ -40,7 +40,7 @@ window.PROJECT={
     {en:"Monitoring with Prometheus and Grafana",fr:"Supervision avec Prometheus et Grafana"}
   ],
   screenshots:[
-    {src:"images/openstack_horizon_overview.jpg",caption:{en:"OpenStack Horizon dashboard — overview",fr:"Tableau de bord OpenStack Horizon — vue d’ensemble"}},
+    {src:"images/openstack_hozrizon_overview.jpg",caption:{en:"OpenStack Horizon dashboard — overview",fr:"Tableau de bord OpenStack Horizon — vue d’ensemble"}},
     {src:"images/openstack_service_list.jpg",caption:{en:"OpenStack services list",fr:"Liste des services OpenStack"}},
     {src:"images/pods_infra.jpg",caption:{en:"Kubernetes pods running on the infrastructure",fr:"Pods Kubernetes en cours d’exécution sur l’infrastructure"}},
     {src:"images/nexus_app_deployment.jpg",caption:{en:"Nexus Gaming application deployed on the cluster",fr:"Application Nexus Gaming déployée sur le cluster"}},
